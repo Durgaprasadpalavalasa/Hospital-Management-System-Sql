@@ -1,0 +1,9 @@
+CREATE OR REPLACE FUNCTION calculate_gst(
+amt NUMBER
+)
+RETURN NUMBER
+IS
+BEGIN
+   RETURN amt * 0.18;
+END;
+/
